@@ -1,7 +1,7 @@
 {
   "dealership": "Turner Volkswagen",
-  "generated_at": "2026-11-18T12:45:39",
-  "vehicle_count": 119,
+  "generated_at": "2026-12-09T18:58:09",
+  "vehicle_count": 123,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -26,6 +26,30 @@
     {
       "name": "Used Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/5c8ebf840b8f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/2bfadc452880.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/2ef9734eeb1f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/162d60fba8a4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/9292047a1c60.html",
       "condition": "used"
     },
@@ -33,6 +57,12 @@
       "name": "Used Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BR2CA7MC562298",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/b455cc32bda3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/9a613b94b5e7.html",
       "condition": "used"
     },
     {
@@ -255,6 +285,15 @@
       "condition": "used"
     },
     {
+      "name": "2022 Volkswagen Tiguan Comfortline R-Line Black Edition",
+      "vin": "3VV8B7AX8NM137467",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/602d85d90318.html",
+      "year": 2022,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
+    },
+    {
       "name": "2023 Lexus UX UX 250h",
       "vin": "JTHB9JBH2P2063413",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/abbf919bbef2.html",
@@ -291,18 +330,18 @@
       "condition": "used"
     },
     {
-      "name": "2024 Volkswagen Golf R BASE ONE OWNER / DSG",
-      "vin": "WVWCB7CDXRW115665",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/892ed3ca58c1.html",
+      "name": "2024 Volkswagen Atlas Cross Sport Execline",
+      "vin": "1V2FE2CA7RC224890",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/a5cbae7d56d3.html",
       "year": 2024,
       "make": "Volkswagen",
-      "model": "Golf R",
+      "model": "Atlas Cross Sport",
       "condition": "used"
     },
     {
-      "name": "2024 Volkswagen Golf R BASE",
-      "vin": "WVWCB7CD4RW115709",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/5c8ebf840b8f.html",
+      "name": "2024 Volkswagen Golf R BASE ONE OWNER / DSG",
+      "vin": "WVWCB7CDXRW115665",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/892ed3ca58c1.html",
       "year": 2024,
       "make": "Volkswagen",
       "model": "Golf R",
@@ -324,15 +363,6 @@
       "year": 2025,
       "make": "Ford",
       "model": "Bronco Sport",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Volkswagen ID. Buzz 1st Edition",
-      "vin": "WVG6YVEB8SH024038",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/2bfadc452880.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "ID. Buzz",
       "condition": "used"
     },
     {
@@ -373,29 +403,11 @@
     },
     {
       "name": "2025 Volkswagen Taos Highline",
-      "vin": "3VV4C7B23SM065359",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/2ef9734eeb1f.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Volkswagen Taos Highline",
       "vin": "3VV4C7B21SM063402",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/c799dad6ff89.html",
       "year": 2025,
       "make": "Volkswagen",
       "model": "Taos",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Volkswagen Tiguan Comfortline",
-      "vin": "3VVER7RM6SM025903",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/9a613b94b5e7.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Tiguan",
       "condition": "used"
     },
     {
@@ -526,15 +538,6 @@
     },
     {
       "name": "2026 Volkswagen Taos Comfortline",
-      "vin": "3VVUC7B21TM006246",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/162d60fba8a4.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Taos Comfortline",
       "vin": "3VVUC7B2XTM002292",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/5cb80670d32d.html",
       "year": 2026,
@@ -546,6 +549,15 @@
       "name": "2026 Volkswagen Taos Comfortline Black Edition",
       "vin": "3VV2C7B26TM029450",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/5e62189776ed.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Volkswagen Taos Comfortline Black Edition",
+      "vin": "3VV2C7B25TM003972",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/80b7bcc949df.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Taos",
@@ -591,6 +603,15 @@
       "name": "2026 Volkswagen Tiguan Trendline",
       "vin": "3VVBR7RM3TM093998",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/b49b45d0021c.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Edition",
+      "vin": "3VVGR7RM0TM039354",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/ef2d22adc87d.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
