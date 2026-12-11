@@ -1,6 +1,6 @@
 {
   "dealership": "Turner Volkswagen",
-  "generated_at": "2026-12-10T21:39:44",
+  "generated_at": "2026-12-10T22:12:36",
   "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -104,6 +104,12 @@
     {
       "name": "New Volkswagen Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BN2CA1TC547497",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/53092f862da3.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BN2CA1TC547497",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/b0aaee07b107.html",
       "condition": "new"
     },
@@ -201,6 +207,18 @@
       "name": "New Volkswagen Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BN2CA1TC547497",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/6cbec97677f3.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BN2CA1TC547497",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/b351c92c6639.html",
+      "condition": "new"
+    },
+    {
+      "name": "New Volkswagen Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BN2CA1TC547497",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/afa367626179.html",
       "condition": "new"
     },
     {
@@ -652,15 +670,6 @@
     },
     {
       "name": "2026 Volkswagen Atlas Cross Sport Highline",
-      "vin": "1V2BC2CA5TC225564",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/53092f862da3.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Atlas Cross Sport Highline",
       "vin": "1V2BC2CA1TC233161",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/198c12977172.html",
       "year": 2026,
@@ -778,26 +787,8 @@
     },
     {
       "name": "2026 Volkswagen Tiguan Trendline 4MOTION",
-      "vin": "3VVBR7RM0TM096681",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/b351c92c6639.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Trendline 4MOTION",
       "vin": "3VVBR7RM6TM099388",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/67ccef470433.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline 4MOTION",
-      "vin": "3VVER7RM2TM100307",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/new/afa367626179.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
