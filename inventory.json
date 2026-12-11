@@ -1,10 +1,40 @@
 {
   "dealership": "Turner Volkswagen",
-  "generated_at": "2026-12-09T21:10:20",
+  "generated_at": "2026-12-10T21:39:44",
   "vehicle_count": 127,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/d312bc9238a9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/cb78fe5a10e6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/ef7108bcaeab.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/3e5641e97ec9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/da894fbe4596.html",
+      "condition": "used"
+    },
     {
       "name": "Used Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BR2CA7MC562298",
@@ -63,6 +93,12 @@
       "name": "Used Inventoryat Turner Volkswagen in Kelowna",
       "vin": "1V2BR2CA7MC562298",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/9a613b94b5e7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used Inventoryat Turner Volkswagen in Kelowna",
+      "vin": "1V2BR2CA7MC562298",
+      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/3b6198b29c03.html",
       "condition": "used"
     },
     {
@@ -282,15 +318,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Volkswagen Atlas Cross Sport Execline",
-      "vin": "1V2FE2CA0MC234881",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/ef7108bcaeab.html",
-      "year": 2021,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used"
-    },
-    {
       "name": "2021 Volkswagen Atlas AWD | LOCALLY DRIVEN | REMOTE START",
       "vin": "1V2BR2CA7MC562298",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/42ed2ebe4bb7.html",
@@ -345,15 +372,6 @@
       "condition": "used"
     },
     {
-      "name": "2024 Audi Q3 Technik",
-      "vin": "WA1FECF30R1062434",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/cb78fe5a10e6.html",
-      "year": 2024,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used"
-    },
-    {
       "name": "2024 Chevrolet Silverado 1500 ZR2",
       "vin": "3GCUDHEL5RG355049",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/afaff6a9db88.html",
@@ -387,15 +405,6 @@
       "year": 2024,
       "make": "Volkswagen",
       "model": "Golf R",
-      "condition": "used"
-    },
-    {
-      "name": "2025 Audi A3 Sedan Progressiv",
-      "vin": "WAULUCGY2SA062279",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/d312bc9238a9.html",
-      "year": 2025,
-      "make": "Audi",
-      "model": "A3",
       "condition": "used"
     },
     {
@@ -468,24 +477,6 @@
       "year": 2025,
       "make": "Volkswagen",
       "model": "Tiguan",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Atlas Cross Sport Execline",
-      "vin": "1V2FC2CA6TC221203",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/3e5641e97ec9.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Atlas Cross Sport Highline",
-      "vin": "1V2BC2CA9TC215040",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/da894fbe4596.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Atlas Cross Sport",
       "condition": "used"
     },
     {
@@ -609,15 +600,6 @@
       "name": "2026 Volkswagen Tiguan Comfortline",
       "vin": "3VVMR7RM7TM010355",
       "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/7140e3836931.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Tiguan",
-      "condition": "used"
-    },
-    {
-      "name": "2026 Volkswagen Tiguan Comfortline R-Line Black Edition",
-      "vin": "3VVGR7RM0TM039354",
-      "url": "https://willyml1979-dotcom.github.io/turner-volkswagen-mirror/used/3b6198b29c03.html",
       "year": 2026,
       "make": "Volkswagen",
       "model": "Tiguan",
